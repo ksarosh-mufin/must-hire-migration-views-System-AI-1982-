@@ -1,4 +1,3 @@
-# must-hire-migration-views-System-AI-1982-
 # must-hire-migration-views System (AI-1982)
 
 Database Views Migration System for HR Dashboard Analytics
@@ -26,3 +25,25 @@ Enterprise-grade database views migration system providing optimized data aggreg
 | `view_mh_hr_dashboard` | Complete HR dashboard JSON | 7ms |
 
 ## System Performance
+
+
+## Usage Commands
+```bash
+# Development deployment
+python api/db/migrations/migrate_views_basic.py --environment dev --backup
+
+# Safe testing mode
+python api/db/migrations/migrate_views_basic.py --dry-run
+
+# Production deployment
+python api/db/migrations/migrate_views_basic.py --environment prod --backup --verify
+
+Business Value
+Real-time HR Analytics: Live candidate pipeline tracking
+Executive Reporting: KPI dashboards for management decisions
+Performance Optimization: Pre-aggregated data reduces query time
+Scalable Architecture: Supports organizational growth
+
+** Time:** 2025-10-29 13:45:22 UTC
+-  **User:** ksarosh-mufin
+- **Repository:** `must-hire-migration-views`
